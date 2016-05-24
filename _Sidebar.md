@@ -1,10 +1,10 @@
 * [Home](Home)
-* Getting Started
-* How it Works
-* How to Use
-* Controllers
-* WebSocket
-* Extending
+* [Getting Started](Getting-Started)
+* [How it Works](How-it-Works)
+* [How to Use](How-to-Use)
+* [Controller](Controller)
+* [WebSocket](WebSocket)
+* [Extending](Extending)
 * Reusable Libraries
 * [Extensions](Extensions)
   * [Http](Http-Ext)
@@ -12,4 +12,4 @@
   * [Dropwizard](Dropwizard-Ext)
   * [Ratpack](Ratpack-Ext)
   * [Servlet](Servlet-Ext)
-* Contributing
+* [Contributing](Contributing)
