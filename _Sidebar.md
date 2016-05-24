@@ -5,9 +5,9 @@
 * Controllers
 * WebSocket
 * Integrations
-** Spring
-** Dropwizard
-** Ratpack
-** Servlet
+  * Spring
+  * Dropwizard
+  * Ratpack
+  * Servlet
 * Extending
 * Reusable Libraries
