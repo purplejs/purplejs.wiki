@@ -4,10 +4,11 @@
 * How to Use
 * Controllers
 * WebSocket
+* Extending
+* Reusable Libraries
 * Integrations
   * Spring
   * Dropwizard
   * Ratpack
   * Servlet
-* Extending
-* Reusable Libraries
+* Contributing
