@@ -6,9 +6,10 @@
 * WebSocket
 * Extending
 * Reusable Libraries
-* Integrations
-  * Spring
-  * Dropwizard
-  * Ratpack
-  * Servlet
+* [Extensions](Extensions)
+  * [Http](Http-Ext)
+  * [Spring](Spring-Ext)
+  * [Dropwizard](Dropwizard-Ext)
+  * [Ratpack](Ratpack-Ext)
+  * [Servlet](Servlet-Ext)
 * Contributing
