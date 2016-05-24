@@ -5,11 +5,11 @@
 * [Controller](Controller)
 * [WebSocket](WebSocket)
 * [Extending](Extending)
-* Reusable Libraries
 * [Extensions](Extensions)
   * [Http](Http-Ext)
   * [Spring](Spring-Ext)
   * [Dropwizard](Dropwizard-Ext)
   * [Ratpack](Ratpack-Ext)
   * [Servlet](Servlet-Ext)
+* [Reusable Libraries](Libraries)
 * [Contributing](Contributing)
