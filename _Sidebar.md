@@ -9,7 +9,7 @@
   * [Spring](Spring-Ext)
   * [Dropwizard](Dropwizard-Ext)
   * [Ratpack](Ratpack-Ext)
-  * [Servlet](Servlet-Ext)
+  * [Servlet](Servlet-Extension)
 * [Reusable Libraries](Libraries)
 * [Testing](Testing)
 * [Contributing](Contributing)
