@@ -1,5 +1,12 @@
 PurpleJS can be used in your existing J2EE web-application using the servlet extension. 
 
+### Servlet mapping
+
+To use PurpleJS in your application, you can add the servlet in your ``web.xml`` file as shown below.
+
+    <web-app>
+       ...
+    </web-app>
 
 ### Init parameters
 
