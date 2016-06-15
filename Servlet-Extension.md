@@ -1,4 +1,6 @@
-PurpleJS can be used in your existing J2EE web-application using the servlet extension. 
+PurpleJS can be used in your existing J2EE web-application using the servlet extension. To add this extension, please update your gradle build with the following dependency:
+
+    compile 'io.purplejs:purplejs-servlet:1.0.0'
 
 ### Servlet mapping
 
