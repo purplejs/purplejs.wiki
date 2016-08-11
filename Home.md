@@ -1,1 +1,1 @@
-Welcome to the purplejs wiki!
+Welcome to the purplejs wiki!!
