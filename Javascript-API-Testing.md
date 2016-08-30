@@ -9,6 +9,7 @@ Available functions:
 * [test](#test-name-func)
 * [before](#before-func)
 * [after](#after-func)
+* [assert](#assert-value-message)
 
 
 ### test (*name, func*)
