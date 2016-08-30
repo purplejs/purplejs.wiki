@@ -10,6 +10,8 @@ Available functions:
 * [before](#before-func)
 * [after](#after-func)
 * [assert](#assert-value-message)
+* [assertEquals](#assertEquals-expected-actual-message)
+* [assertNotEquals](#assertNotEquals-expected-actual-message)
 
 
 ### test (*name, func*)
