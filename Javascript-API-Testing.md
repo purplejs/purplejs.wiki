@@ -9,6 +9,7 @@ Available functions:
 * [test](#test-name-func)
 * [before](#before-func)
 * [after](#after-func)
+* [mock](#mock-path-object)
 * [assert](#assert-value-message)
 * [assertEquals](#assertequals-expected-actual-message)
 * [assertNotEquals](#assertnotequals-expected-actual-message)
@@ -51,6 +52,20 @@ Sets a method that should be executed after every test. This can be used to clea
 ```js
 t.after(function() {
    ...
+});
+```
+
+### mock (*path, object*)
+
+Mock a library for require. 
+
+> Arguments:
+> * `path` {string} - Full path of the library to mock.
+> * `object` {any} - Actual object to return for require.
+
+```js
+t.mock('/lib/something', {
+  ...
 });
 ```
 
