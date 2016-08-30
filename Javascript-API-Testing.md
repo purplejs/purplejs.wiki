@@ -4,6 +4,10 @@ This page describes the `testing` javascript API. The API is bundled in the `pur
 var t = require('/lib/testing');
 ```
 
+Methods:
+
+* [test](#test_name_test
+
 #### test (*name, test*)
 
 This method adds a named (`name`) test that calls the provided function (`func`).
@@ -27,6 +31,19 @@ Sets a method that should be executed before every test. This can be used to set
 
 ```js
 t.before(function() {
+   ...
+});
+```
+
+#### after (*func*)
+
+Sets a method that should be executed after every test. This can be used to clean up state after test.
+
+> Arguments:
+> * `func` {function} - Function to be called after each test.
+
+```js
+t.after(function() {
    ...
 });
 ```
