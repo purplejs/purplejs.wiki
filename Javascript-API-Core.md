@@ -1,6 +1,6 @@
 This page describes the `core` javascript API. The API is bundled in the `purplejs-core` module. Start using it like this:
 
-```javascript
+```js
 var core = require('/lib/core');
 ```
 
@@ -17,7 +17,7 @@ Available functions:
 
 Reads text from a binary stream. If it's not a binary stream it will return a empty string. 
 
-```javascript
+```js
 var text = core.readText(stream);
 ```
 
@@ -25,7 +25,7 @@ var text = core.readText(stream);
 
 Reads lines from a stream. If it's not a binary stream it will return a empty array. 
 
-```javascript
+```js
 var lines = core.readLines(stream);
 ```
 
