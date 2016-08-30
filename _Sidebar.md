@@ -10,8 +10,12 @@
   * [Dropwizard](Dropwizard-Ext)
   * [Ratpack](Ratpack-Ext)
   * [Servlet](Servlet-Extension)
-* Javascript API
-  * [Http](Javascript-Http)
+* *Javascript API*
+  * [Core](Javascript-API-Core)
+  * [Http](Javascript-API-Http)
+  * [WebSocket](Javascript-API-WebSocket)
+  * [Router](Javascript-API-Router)
+  * [Testing](Javascript-API-Testing)
 * [Reusable Libraries](Libraries)
 * [Testing](Testing)
 * [Contributing](Contributing)
