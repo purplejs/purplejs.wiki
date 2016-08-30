@@ -6,9 +6,12 @@ var t = require('/lib/testing');
 
 Methods:
 
-* [test](#test_name_test
+* [test](#test-name-func)
+* [before](#before-func)
+* [after](#after-func)
 
-#### test (*name, test*)
+
+#### test (*name, func*)
 
 This method adds a named (`name`) test that calls the provided function (`func`).
 
