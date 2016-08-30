@@ -1,4 +1,4 @@
-This page describes the `core` javascript API. The API is bundled in the `purplejs-core` jar-file. Start using it like this:
+This page describes the `core` javascript API. The API is bundled in the `purplejs-core` module. Start using it like this:
 
 ```javascript
 var core = require('/lib/core');
