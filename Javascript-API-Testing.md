@@ -51,13 +51,15 @@ t.after(function() {
 });
 ```
 
-### assertTrue (*actual*)
+### assert (*value, [message]*)
 
-Checks if the provided value (`actual`) is `true`. Throws an exception if the value is `false`.
+Checks if the provided value (`value`) is `true`. Throws an exception if the value is `false`.
 
 > Arguments:
-> * `actual` {boolean} - Value to be checked for.
+> * `value` {boolean} - Value to be checked for.
+> * `message` {string?} - Optional message.
 
 ```js
-t.assertTrue(1 == value);
+t.assert(1 == value, 'value should be 1');
 ```
+
