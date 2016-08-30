@@ -11,7 +11,7 @@ Methods:
 * [after](#after-func)
 
 
-#### test (*name, func*)
+### test (*name, func*)
 
 This method adds a named (`name`) test that calls the provided function (`func`).
 
@@ -25,7 +25,7 @@ t.test('should add numbers', function() {
 });
 ```
 
-#### before (*func*)
+### before (*func*)
 
 Sets a method that should be executed before every test. This can be used to setup some fixtures that needs to be reset for each test.
 
@@ -38,7 +38,7 @@ t.before(function() {
 });
 ```
 
-#### after (*func*)
+### after (*func*)
 
 Sets a method that should be executed after every test. This can be used to clean up state after test.
 
