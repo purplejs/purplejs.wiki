@@ -4,7 +4,7 @@ This page describes the `testing` javascript API. The API is bundled in the `pur
 var t = require('/lib/testing');
 ```
 
-Methods:
+Available functions:
 
 * [test](#test-name-func)
 * [before](#before-func)
