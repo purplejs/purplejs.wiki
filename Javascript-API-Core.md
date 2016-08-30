@@ -15,7 +15,19 @@ Available functions:
 
 ### readText
 
+Reads text from a binary stream. If it's not a binary stream it will return a empty string. 
+
+```javascript
+var text = core.readText(stream);
+```
+
 ### readLines
+
+Reads lines from a stream. If it's not a binary stream it will return a empty array. 
+
+```javascript
+var lines = core.readLines(stream);
+```
 
 ### processLines
 
