@@ -6,12 +6,12 @@ var core = require('/lib/core');
 
 Available functions:
 
-* [readText](#readText)
-* [readLines](#readLines)
-* [processLines](#processLines)
-* [getStreamSize](#getStreamSize)
-* [newStream](#newStream)
-* [loadResource](#loadResource)
+* [readText](#readtext)
+* [readLines](#readlines)
+* [processLines](#processlines)
+* [getStreamSize](#getstreamsize)
+* [newStream](#newstream)
+* [loadResource](#loadresource)
 
 ### readText
 
