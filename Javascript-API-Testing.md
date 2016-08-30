@@ -3,3 +3,31 @@ This page describes the `testing` javascript API. The API is bundled in the `pur
 ```js
 var t = require('/lib/testing');
 ```
+
+#### test (*name, test*)
+
+This method adds a named (`name`) test that calls the provided function (`func`).
+
+> Arguments:
+> * `name` {string} - Name of the test method to add.
+> * `func` {function} - Actual test function.
+
+```js
+t.test('should add numbers', function() {
+   ...
+});
+```
+
+#### before (*func*)
+
+Sets a method that should be executed before every test. This can be used to setup some fixtures that needs to be reset for each test.
+
+> Arguments:
+> * `func` {function} - Function to be called before each test.
+
+```js
+t.before(function() {
+   ...
+});
+```
+
