@@ -19,7 +19,3 @@
 * [Router](Javascript-API-Router)
 * [Testing](Javascript-API-Testing)
 
-
-* [Reusable Libraries](Libraries)
-* [Testing](Testing)
-* [Contributing](Contributing)
