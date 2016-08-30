@@ -77,3 +77,15 @@ Checks if `actual` value is equals to `expected` value (`actual == expected`). T
 t.assertEquals(1, value, 'value should be 1');
 ```
 
+### assertNotEquals (*expected, actual, [message]*)
+
+Checks if `actual` value is not-equal to `expected` value (`actual != expected`). Throws exception otherwise.
+
+> Arguments:
+> * `expected` {any} - Expected value.
+> * `actual` {any} - Actual value.
+> * `message` {string?} - Optional message.
+
+```js
+t.assertNotEquals(2, value, 'value should not be 2');
+```
