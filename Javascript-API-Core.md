@@ -12,6 +12,7 @@ Available functions:
 * [getStreamSize](#getstreamsize)
 * [newStream](#newstream)
 * [loadResource](#loadresource)
+
 ___
 
 ### readText
