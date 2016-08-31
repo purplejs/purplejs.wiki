@@ -6,102 +6,130 @@ var t = require('/lib/testing');
 
 Available functions:
 
-* [test](#test-name-func)
-* [before](#before-func)
-* [after](#after-func)
-* [mock](#mock-path-object)
-* [assert](#assert-value-message)
-* [assertEquals](#assertequals-expected-actual-message)
-* [assertNotEquals](#assertnotequals-expected-actual-message)
+* [test](#test)
+* [before](#before)
+* [after](#after)
+* [mock](#mock)
+* [assert](#assert)
+* [assertEquals](#assertequals)
+* [assertNotEquals](#assertnotequals)
 
+___
 
-### test (*name, func*)
+### test
 
 This method adds a named (`name`) test that calls the provided function (`func`).
 
-> Arguments:
-> * `name` {string} - Name of the test method to add.
-> * `func` {function} - Actual test function.
+**Arguments**
+
+* `name` {string} - Name of the test method to add.
+* `func` {function} - Actual test function.
+
+**Example**
 
 ```js
 t.test('should add numbers', function() {
    ...
 });
 ```
+___
 
-### before (*func*)
+### before
 
 Sets a method that should be executed before every test. This can be used to setup some fixtures that needs to be reset for each test.
 
-> Arguments:
-> * `func` {function} - Function to be called before each test.
+**Arguments**
+
+* `func` {function} - Function to be called before each test.
+
+**Example**
 
 ```js
 t.before(function() {
    ...
 });
 ```
+___
 
-### after (*func*)
+### after
 
 Sets a method that should be executed after every test. This can be used to clean up state after test.
 
-> Arguments:
-> * `func` {function} - Function to be called after each test.
+**Arguments**
+
+* `func` {function} - Function to be called after each test.
+
+**Example**
 
 ```js
 t.after(function() {
    ...
 });
 ```
+___
 
-### mock (*path, object*)
+### mock
 
 Mock a library for require. 
 
-> Arguments:
-> * `path` {string} - Full path of the library to mock.
-> * `object` {any} - Actual object to return for require.
+**Arguments**
+
+* `path` {string} - Full path of the library to mock.
+* `object` {any} - Actual object to return for require.
+
+**Example**
 
 ```js
 t.mock('/lib/something', {
   ...
 });
 ```
+___
 
-### assert (*value, [message]*)
+### assert
 
 Checks if the provided value (`value`) is `true`. Throws an exception if the value is `false`.
 
-> Arguments:
-> * `value` {boolean} - Value to be checked for.
-> * `message` {string?} - Optional message.
+**Arguments**
+
+* `value` {boolean} - Value to be checked for.
+* `message` {string?} - Optional message.
+
+**Example**
 
 ```js
 t.assert(1 == value, 'value should be 1');
 ```
+___
 
-### assertEquals (*expected, actual, [message]*)
+### assertEquals
 
 Checks if `actual` value is equals to `expected` value (`actual == expected`). Throws exception otherwise.
 
-> Arguments:
-> * `expected` {any} - Expected value.
-> * `actual` {any} - Actual value.
-> * `message` {string?} - Optional message.
+**Arguments**
+
+* `expected` {any} - Expected value.
+* `actual` {any} - Actual value.
+* `message` {string?} - Optional message.
+
+**Example**
 
 ```js
 t.assertEquals(1, value, 'value should be 1');
 ```
+___
 
-### assertNotEquals (*expected, actual, [message]*)
+### assertNotEquals
 
 Checks if `actual` value is not-equal to `expected` value (`actual != expected`). Throws exception otherwise.
 
-> Arguments:
-> * `expected` {any} - Expected value.
-> * `actual` {any} - Actual value.
-> * `message` {string?} - Optional message.
+**Arguments**
+
+* `expected` {any} - Expected value.
+* `actual` {any} - Actual value.
+* `message` {string?} - Optional message.
+
+**Example**
 
 ```js
 t.assertNotEquals(2, value, 'value should not be 2');
