@@ -12,22 +12,37 @@ Available functions:
 * [getStreamSize](#getstreamsize)
 * [newStream](#newstream)
 * [loadResource](#loadresource)
+___
 
 ### readText
 
 Reads text from a binary stream. If it's not a binary stream it will return a empty string. 
 
+**Arguments**
+
+* `stream` {stream} - Stream to read text from.
+
+**Example**
+
 ```js
 var text = core.readText(stream);
 ```
+___
 
 ### readLines
 
 Reads lines from a stream. If it's not a binary stream it will return a empty array. 
 
+**Arguments**
+
+* `stream` {stream} - Stream to read text lines from.
+
+**Example**
+
 ```js
 var lines = core.readLines(stream);
 ```
+___
 
 ### processLines
 
