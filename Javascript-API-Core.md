@@ -1,6 +1,7 @@
 This page describes the `core` javascript API. The API is bundled in the `purplejs-core` module. Start using it like this:
 
 ```js
+// Import core functions
 var core = require('/lib/core');
 ```
 
