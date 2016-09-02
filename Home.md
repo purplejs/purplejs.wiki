@@ -3,8 +3,8 @@
 PurpleJS is a simple and capable framework for creating performant web applications without leaving Javascript. It is created in Java to give the flexibility and performance Java provides. It's optional to use Java but it's required if you need to embed PurpleJS in existing applications.
 
 > **NOTE!**
-> Right now we are working hard to get the documentation up to a decent level. The wiki-pages here will be
-> updated in the following days with more relevant documentation.
+> Documentation is vital for this kind of project. We are working hard on the docs as you are reading this and 
+> promise decent documentation will be available very soon.  
 
 For now, please look at our examples:
 
