@@ -1,4 +1,3 @@
 **An Enonic sponsored project**  
-[Enonic](http://enonic.com) | [Twitter @EnonicHQ](https://twitter.com/EnonicHQ)
-___
+[Enonic](http://enonic.com) | [Twitter @EnonicHQ](https://twitter.com/EnonicHQ) | 
 [PurpleJS](http://purplejs.io) | [Twitter @purple_js](https://twitter.com/purple_js)
