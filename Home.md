@@ -1,10 +1,12 @@
 <img align="right" src="https://raw.githubusercontent.com/purplejs/purplejs/master/misc/logo.png">
 
-PurpleJS is a Javascript framework running on the Java Virtual Machine. PurpleJS makes it easy to build performant and lightweight Javascript applications on the server. With PurpleJS you can combine the best of Javascript and Java in a single application. Access to the wast Java community and the robustness and performance of the JVM, while benefiting from the simplicity and flexibility of Javascript. PurpleJS is an alternative to node.js for Java projects.
+PurpleJS is a Javascript framework running on the Java Virtual Machine. PurpleJS makes it easy to build performant and lightweight Javascript applications on the server. 
+
+PurpleJS gives Javascript developers access to the wast Java community and the robustness and performance of the JVM. Java developers may benefit from the simplicity and flexibility of Javascript in their projects. PurpleJS is an alternative to Node.js for Java projects.
 
 Use PurpleJS when you want to
 * code Javascript, but your application needs to run on the JVM
-* build fast and lightweight http applications without the complexity of node.js' asynchronous model  
+* build fast and lightweight http applications without the complexity of Node.js' asynchronous model  
 * create server applications with Javascript but access and use Java libraries
 * build server applications with Javascript that can run on any infrastructure
 * code fast, no need to compile or re-deploy - especially useful for front-end projects.
