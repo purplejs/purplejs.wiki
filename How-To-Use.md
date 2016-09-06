@@ -52,6 +52,8 @@ Execute your application by running `run` command on Gradle. This will start the
 gradle run
 ```
 
+Point your browser to `http://localhost:8080` and notice the error. This is because you have not yet added any application logic.
+
 
 ## Implementing Main
 
