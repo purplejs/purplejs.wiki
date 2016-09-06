@@ -3,6 +3,12 @@
 * [Home](Home)
 * [How To Use](How-To-Use)
 
+**Integration**
+
+* [Embedding](Embedding)
+* [Building a Library](Building-a-Library)
+* [List of Libraries](Library-List)
+
 **Javascript API**
 
 * [Global](Javascript-API-Global)
@@ -11,12 +17,6 @@
 * [WebSocket](Javascript-API-WebSocket)
 * [Router](Javascript-API-Router)
 * [Testing](Javascript-API-Testing)
-
-**Integration**
-
-* [Embedding](Embedding)
-* [Building a Library](Building-a-Library)
-* [List of Libraries](Library-List)
 
 **Contributing**
 
