@@ -72,3 +72,5 @@ After the file has been saved, head over to `http://localhost:8080` again and be
 
 ## What's Next
 
+This shows a very limited example but you can head over to the [PurpleJS Examples Repository](https://github.com/purplejs/purplejs-examples) to see more examples. 
+
