@@ -7,7 +7,6 @@
 
 * [Embedding](Embedding)
 * [Building a Library](Building-a-Library)
-* [List of Libraries](Library-List)
 
 **Javascript API**
 
@@ -18,6 +17,7 @@
 * [Router](Javascript-API-Router)
 * [Testing](Javascript-API-Testing)
 
-**Contributing**
+**Appendix**
 
-* [Guildelines](Contribution-Guidelines)
+* [List of Libraries](Library-List)
+* [Contribution Guildelines](Contribution-Guidelines)
