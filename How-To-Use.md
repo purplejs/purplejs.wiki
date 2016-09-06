@@ -57,9 +57,18 @@ Point your browser to `http://localhost:8080` and notice the error. This is beca
 
 ## Implementing Main
 
-...
+Next thing to do is to create your `main.js` file. This should be placed under `src/main/resources/app` folder. For simplicity, let's just create a simple Hello-application.
+
+```js
+exports.get = function () {
+  return {
+    body: 'Hello World!'
+  };
+};
+```
+
+After the file has been saved, head over to `http://localhost:8080` again and behold the magic! This is a very simple example, but illustrates the key points of the framework. It should be very easy to get started and build something useful. 
 
 
 ## What's Next
 
-...
