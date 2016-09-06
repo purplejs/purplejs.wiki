@@ -5,6 +5,7 @@ Table of Contents:
 * [Installing Required Software](#installing-required-software)
 * [Initializing the Project](#initializing-the-project)
 * [Implementing Main](#initializing-the-project)
+* [What's Next](#whats-next)
 
 ___
 
@@ -31,3 +32,7 @@ You will also need to have a good code editor. Here's a list of my favorite edit
 
 ...
 
+
+## What's Next
+
+...
