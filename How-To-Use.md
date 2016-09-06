@@ -1,5 +1,11 @@
 This guide will give you a gentle introduction to PurpleJS by building a simple application. The fastest and simplest way to get you started with PurpleJS is to use PurpleJS Boot. 
 
+Table of Contents:
+
+* [Installing required software](#installing-required-software)
+
+___
+
 ## Installing required software
 
 Before we get started, you will need to install some required software (if you have not already installed it). First, we need Java since PurpleJS is built on Java (and Nashorn Javascript engine). Install the following required software:
