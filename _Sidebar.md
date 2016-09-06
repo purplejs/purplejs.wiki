@@ -1,4 +1,7 @@
+**Getting Started**
+
 * [Home](Home)
+* [How To Use](How-To-Use)
 
 **Javascript API**
 
@@ -8,3 +11,13 @@
 * [WebSocket](Javascript-API-WebSocket)
 * [Router](Javascript-API-Router)
 * [Testing](Javascript-API-Testing)
+
+**Integration**
+
+* [Embedding](Embedding)
+* [Building a Library](Building-a-Library)
+* [List of Libraries](Library-List)
+
+**Contributing**
+
+* [Guildelines](Contribution-Guidelines)
