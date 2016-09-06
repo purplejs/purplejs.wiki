@@ -5,10 +5,8 @@ Available objects and functions:
 
 * [require](#require)
 * [resolve](#resolve)
-* [log.debug](#log)
-* [log.info](#log)
-* [log.warning](#log)
-* [log.error](#log)
+* [log](#log)
+* [__ (double underscore)](#__-double-underscore)
 
 ___
 
@@ -50,6 +48,35 @@ use relative or absolute path.
 ```js
 // Resolve relative to this
 var path = resolve('./other.html');
+```
+
+___
+
+### log
+
+This object has 4 logging functions (`debug`, `info`, `warning`, `error`). Each
+takes the same number of arguments and will log to the specified logging
+channel.
+
+**Arguments**
+
+* `message` {string} - Message that can be formatted using sprintf syntax.
+* `args` {any...} - An optional list of arguments that is used in the format string.
+
+**Example**
+
+```js
+// Log debug message
+log.debug('Logging debug');
+
+// Log info message
+log.info('Logged as %s', 'info');
+
+// Log warning message
+log.warning('This is %s as %s', 'logged', 'warning');
+
+// Log error message
+log.error('This is an error message');
 ```
 
 ___
