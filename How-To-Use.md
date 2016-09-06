@@ -2,11 +2,13 @@ This guide will give you a gentle introduction to PurpleJS by building a simple 
 
 Table of Contents:
 
-* [Installing required software](#installing-required-software)
+* [Installing Required Software](#installing-required-software)
+* [Initializing the Project](#initializing-the-project)
+* [Implementing Main](#initializing-the-project)
 
 ___
 
-## Installing required software
+## Installing Required Software
 
 Before we get started, you will need to install some required software (if you have not already installed it). First, we need Java since PurpleJS is built on Java (and Nashorn Javascript engine). Install the following required software:
 
@@ -18,3 +20,14 @@ You will also need to have a good code editor. Here's a list of my favorite edit
 * [IntelliJ](https://www.jetbrains.com/idea/) (free and payed editions)
 * [Atom](https://atom.io/) (free)
 * [Visual Studio Code](https://code.visualstudio.com/) (free). 
+
+
+## Initializing the Project
+
+...
+
+
+## Implementing Main
+
+...
+
