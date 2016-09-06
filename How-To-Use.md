@@ -1,4 +1,4 @@
-This guide will give you a gentle introduction to PurpleJS by building a simple application using `purplejs-boot`. The `purplejs-boot` is the fastest and simplest way to get you started with PurpleJS. 
+This guide will give you a gentle introduction to PurpleJS by building a simple application. The fastest and simplest way to get you started with PurpleJS is to use PurpleJS Boot. 
 
 ## Installing required software
 
