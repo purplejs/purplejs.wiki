@@ -1,6 +1,6 @@
 * [Home](Home)
 
-** Javascript API**
+**Javascript API**
 
 * [Global](Javascript-API-Global)
 * [Core](Javascript-API-Core)
