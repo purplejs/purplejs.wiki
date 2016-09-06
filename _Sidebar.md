@@ -1,6 +1,7 @@
 * [Home](Home)
 
 * [Javascript API](Javascript-API)
+  * [Global](Javascript-API-Global)
   * [Core](Javascript-API-Core)
   * [Http](Javascript-API-Http)
   * [WebSocket](Javascript-API-WebSocket)
