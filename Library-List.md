@@ -1,4 +1,4 @@
-Here's a list of all official and unofficial PurpleJS libraries and integrations. 
+Here's a list of all official and unofficial PurpleJS libraries, extensions and integrations. 
 
 **Official**
 
