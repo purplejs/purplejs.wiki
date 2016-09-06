@@ -27,14 +27,14 @@ You will also need to have a good code editor. Here's a list of my favorite edit
 
 First thing to do is to initialize your project. Since we are (for now) using Gradle, you will need to create a `build.gradle` file. First, create an empty directory:
 
-```shell
+```
 mkdir myapp
 cd myapp
 ```
 
 Then, create `build.gradle` file and put in the following code:
 
-```groovy
+```
 plugins {
   id "io.purplejs.boot" version "0.6.0"
 }
@@ -42,17 +42,15 @@ plugins {
 
 After this you can now test your build. Test it by issuing the following shell command:
 
-```groovy
+```
 gradle build
 ```
 
-If you want to create a standalone project that does not require Gradle to build, execute the following:
+Execute your application by running `run` command on Gradle. This will start the server and serve requests on `http://localhost:8080`.
 
-```groovy
-gradle wrapper
 ```
-
-This will create a Gradle wrapper so you can execute Gradle using `gradlew` in the same folder.
+gradle run
+```
 
 
 ## Implementing Main
