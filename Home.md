@@ -4,7 +4,7 @@
 
 It's an alternative to Node.js for Java projects. PurpleJS makes it easy to build performant and lightweight Javascript server applications without the complexity of Node.js asynchronous programming model.  
 
-PurpleJS gives Javascript developers access to the wast Java community and the robustness and performance of the JVM. Java developers benefit from the simplicity and flexibility of Javascript in their projects.
+PurpleJS gives Javascript developers access to the vast Java community and the robustness and performance of the JVM. Java developers benefit from the simplicity and flexibility of Javascript in their projects.
 
 **Use PurpleJS when you want to:**
 * code Javascript, but your application needs to run on the JVM
