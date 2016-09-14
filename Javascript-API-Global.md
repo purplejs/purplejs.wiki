@@ -22,14 +22,14 @@ Follows the some parts of the `require-js` specification.
 **Example**
 
 ```js
-// Resolve relative javascript file
-var other = resolve('./other.js');
+// Require relative javascript file
+var other = require('./other.js');
 
-// Resolve absolute javascript file
-other = resolve('/path/to/other.js');
+// Require absolute javascript file
+other = require('/path/to/other.js');
 
-// Resolve without .js extension
-other = resolve('./other');
+// Require without .js extension
+other = require('./other');
 ```
 
 ___
