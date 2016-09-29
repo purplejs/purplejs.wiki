@@ -2,7 +2,7 @@ This library enable the use of [Thymeleaf](http://www.thymeleaf.org/) as a templ
 
 ```
 dependencies {
-  compile "io.purplejs:thymeleaf:${purplejs.version}"
+  compile "io.purplejs:purplejs-thymeleaf:${purplejs.version}"
 }
 ```
 
