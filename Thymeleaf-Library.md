@@ -45,6 +45,26 @@ Here's the Thymeleaf template:
 </div>
 ```
 
+### Calling Functions
+
+The model supplied can also include functions. To call the functions passed in the model, you can use `#js.exec(..)` method within the template. Here's a simple template using the function:
+
+```html
+<div>
+  <div data-th-text="${#js.exec(sum, 3, 4)}">Sum</div>
+</div>
+```
+
+And the model to make this work:
+
+```js
+var model = {
+  sum: function(a, b) {
+    return a + b;
+  }
+};
+```
+
 ### Extending
 
 To extend Thymeleaf with other dialects, you can create the dialect as normal (refer to the Thymeleaf documentation) and register it using normal Java `ServiceLoader` discovery. Just add a file called `META-INF/services/org.thymeleaf.dialect.IDialect` in your project and add a line for each dialect (qualified class name) you want to register.
