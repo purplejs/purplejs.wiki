@@ -8,6 +8,10 @@
 * [Embedding](Embedding)
 * [Building a Library](Building-a-Library)
 
+**Libraries**
+
+* [Thymeleaf](Thymeleaf-Library)
+
 **Javascript API**
 
 * [Global](Javascript-API-Global)
