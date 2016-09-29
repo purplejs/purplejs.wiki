@@ -10,6 +10,7 @@
 
 **Libraries**
 
+* [Router](Router-Library)
 * [Mustache](Mustache-Library)
 * [Thymeleaf](Thymeleaf-Library)
 
