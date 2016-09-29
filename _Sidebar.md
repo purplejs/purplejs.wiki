@@ -10,6 +10,7 @@
 
 **Libraries**
 
+* [Mustache](Mustache-Library)
 * [Thymeleaf](Thymeleaf-Library)
 
 **Javascript API**
