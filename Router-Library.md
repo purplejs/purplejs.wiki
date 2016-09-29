@@ -69,3 +69,36 @@ To allow for matching all that starts with a path, you can use regular expressio
 router.get('/match/everything/{path:.+}', function(req) {
   ...
 });
+
+You can also match for every HTTP methods:
+
+```js
+router.all('/persons', function(req) {
+  ...
+});
+```
+
+And to match for a generic method and path:
+
+```js
+router.route('PATCH', '/persons', function(req) {
+  ...
+});
+```
+
+### Filters
+
+Filters can be added to the routing. All filters are executed in the order that it was added. In each filter you can decide if you want to go to the next in chain or just abort the execution chain. 
+
+```js
+// Add a filter to just log the request.
+router.filter(function(req, next) {
+
+  // Log info.
+  log.info('Entered ' + req.path);
+
+  // Execute next and return.
+  return next(req);
+
+});
+```
