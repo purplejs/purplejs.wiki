@@ -36,6 +36,13 @@ If everything works, you will see something like this:
 ...
 ```
 
+Congratulations, the project is now set up and we can start coding our application.
+
+
+## Main application file
+
+
+
 * What is PurpleJS
 * What should we build?
 * Installing Java and Gradle
