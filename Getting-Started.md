@@ -70,6 +70,42 @@ exports.get = function(req) {
 The above example will output `{ name: 'Bill', age: 60 }` with `status = 200` and `contentType = 'application/json'`.
 
 
+## Request parameters
+
+When serving a request we can get various information from the request. If you need to see what's inside the request, you could just return it as JSON like this:
+
+```js
+exports.get = function(req) {
+  return {
+    body: req
+  };
+};
+```
+
+Let's modify `main.js` to implement a random generator that returns a random number between `1` and `max`. 
+The `max` parameter should be read from `max` request parameter. First, we define the random number function.
+
+```js
+function getRandom(max) {
+  return Math.floor((Math.random() * max) + 1)
+};
+```
+
+Then we modify our `exports.get` function to return the random number based on a request parameter.
+
+```js
+exports.get = function(req) {
+  var max = req.params.max || 10;
+
+  return {
+    body: getRandom(max)
+  };
+};
+```
+
+
+
+
 ## Routing
 
 Sooner or later you will find yourself in need of a router. A router can route requests to different controllers and you can split your logic up into multiple files. Let's change our `main.js` file to include a router.
