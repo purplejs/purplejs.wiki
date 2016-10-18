@@ -36,7 +36,7 @@ If everything works, you will see something like this:
 ...
 ```
 
-Congratulations, the project is now set up and we can start coding our application.
+Congratulations, the project is now set up and we can start coding our application. Let's leave the application running. The system will pick up any changes so we do not need to restart the server while coding.
 
 
 ## Main application file
