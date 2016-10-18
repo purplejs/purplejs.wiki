@@ -53,7 +53,7 @@ exports.get = function(req) {
 };
 ```
 
-When we now refresh our browser again ([`http://localhost:8080`](http://localhost:8080)), then a `Hello World` message appears. Simple but illustrates how simple it is to create a controller. You export the `HTTP method` that should be handled and returns the response. This response has properties like `body`, `contentType`, `headers` and `status`. The `status` is default set to `200` (OK). If we want to return JSON instead, just set a JSON-array or JSON-object to the `body` property.
+When we now refresh our browser again ([`http://localhost:8080`](http://localhost:8080)), then a `Hello World` message appears. Simple, but illustrates how simple it is to create a controller. You export the `HTTP method` that should be handled and returns the response. This response has properties like `body`, `contentType`, `headers` and `status`. The `status` is default set to `200` (OK). If we want to return JSON instead, just set a JSON-array or JSON-object to the `body` property.
 
 ```
 exports.get = function(req) {
@@ -66,6 +66,7 @@ exports.get = function(req) {
 };
 ```
 
+The above example will output `{ name: 'Bill', age: 60 }` with `status = 200` and `contentType = 'application/json'`.
 
 * What is PurpleJS
 * What should we build?
