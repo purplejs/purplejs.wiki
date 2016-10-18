@@ -103,6 +103,7 @@ exports.get = function(req) {
 };
 ```
 
+If we now access [`http://localhost:8080`](http://localhost:8080) without any parameters, we will get a random number between `1` and `10`. Requesting [`http://localhost:8080?max=100`](http://localhost:8080?max=100) will give a random number between `1` and `100`. 
 
 
 
