@@ -92,6 +92,14 @@ router.get('/random', function(req) {
 });
 ```
 
+To make this work we will need to modify our `exports.get` method so it delegates to the router that we have just configured.
+
+```js
+exports.get = function(req) {
+  return router.dispatch(req);
+};
+```
+
 ## What's next?
 
 This post is just scratching the surface of what PurpleJS can do. What to check out what more PurpleJS can do? Please checkout the following resources:
