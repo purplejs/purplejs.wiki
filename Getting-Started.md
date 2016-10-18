@@ -46,7 +46,7 @@ If we open our browser and go to [`http://localhost:8080`](http://localhost:8080
 
 So, let's create the file `src/main/resources/app/main.js` and add the following:
 
-```
+```js
 exports.get = function(req) {
   return {
     body: 'Hello World!'
@@ -56,7 +56,7 @@ exports.get = function(req) {
 
 When we now refresh our browser again ([`http://localhost:8080`](http://localhost:8080)), then a `Hello World` message appears. Simple, but illustrates how simple it is to create a controller. You export the `HTTP method` that should be handled and returns the response. This response has properties like `body`, `contentType`, `headers` and `status`. The `status` is default set to `200` (OK). If we want to return JSON instead, just set a JSON-array or JSON-object to the `body` property.
 
-```
+```js
 exports.get = function(req) {
   return {
     body: {
@@ -70,8 +70,27 @@ exports.get = function(req) {
 The above example will output `{ name: 'Bill', age: 60 }` with `status = 200` and `contentType = 'application/json'`.
 
 
+## Routing
 
+Sooner or later you will find yourself in need of a router. A router can route requests to different controllers and you can split your logic up into multiple files. Let's change our `main.js` file to include a router.
 
+```js
+// Create a new router
+var router = require('/lib/router')();
+```
+
+This router can be configured by adding one or more routes. Every route can match both `HTTP method` and `path`. Let's add a route to get a random number.
+
+```js
+// Add route to get random number
+router.get('/random', function(req) {
+  
+  return {
+    body: Math.floor((Math.random() * 10) + 1)
+  };
+
+});
+```
 
 ## What's next?
 
