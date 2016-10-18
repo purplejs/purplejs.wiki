@@ -3,6 +3,7 @@ PurpleJS is a simple and capable framework for creating performant web applicati
 
 In this post I will go trough how to get started building your first web-application in PurpleJS. First off, we need to install two things: [Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and [Gradle](https://gradle.org/gradle-download). Java is needed since PurpleJS is build on Java - that does not mean that you will ever need to program in Java, it's only the runtime. Gradle is a build-system that is used for building applications in PurpleJS. 
 
+It's multiple ways to create a PurpleJS application, but the fastest way to do it is to use PurpleJS Boot. This is a ready-to-go server that's running Jetty and you do not need to worry about anything except your own application logic.
 
 ## Setting up the project
 
@@ -14,6 +15,28 @@ plugins {
 }
 ```
 
+To test if this works, start the server by issuing the following command:
+
+```
+gradle run
+```
+
+If everything works, you will see something like this:
+
+```
+...
+:myapp:classes
+:myapp:run
+  ____                   _          _ ____
+ |  _ \ _   _ _ __ _ __ | | ___    | / ___|
+ | |_) | | | | '__| '_ \| |/ _ \_  | \___ \
+ |  __/| |_| | |  | |_) | |  __/ |_| |___) |
+ |_|    \__,_|_|  | .__/|_|\___|\___/|____/
+                  |_|
+
+15:18:34.394 INFO     i.p.b.i.server.EngineConfigurator - Running in DEV mode. Do not use in production!
+...
+```
 
 * What is PurpleJS
 * What should we build?
