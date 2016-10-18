@@ -121,11 +121,9 @@ This router can be configured by adding one or more routes. Every route can matc
 ```js
 // Add route to get random number
 router.get('/random', function(req) {
-  
   return {
-    body: Math.floor((Math.random() * 10) + 1)
+    body: getRandom(10)
   };
-
 });
 ```
 
@@ -136,6 +134,8 @@ exports.get = function(req) {
   return router.dispatch(req);
 };
 ```
+
+If we now request [`http://localhost:8080`](http://localhost:8080) we will get a `404` since we no longer have a route on `/`, but on `/random`. Accessing [`http://localhost:8080/random`](http://localhost:8080/random) will now give us a random number between `1` and `10`.
 
 ## What's next?
 
