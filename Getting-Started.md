@@ -5,6 +5,7 @@ In this post I will go trough how to get started building your first web-applica
 
 It's multiple ways to create a PurpleJS application, but the fastest way to do it is to use PurpleJS Boot. This is a ready-to-go server that's running Jetty and you do not need to worry about anything except your own application logic.
 
+
 ## Setting up the project
 
 First, we need to setup the project. Create a directory to hold the project files - like `myapp`. Go into the directory and create a file called `build.gradle`. This file should contain the following:
@@ -69,13 +70,16 @@ exports.get = function(req) {
 The above example will output `{ name: 'Bill', age: 60 }` with `status = 200` and `contentType = 'application/json'`.
 
 
+
+
+
 ## What's next?
 
-What to check out more of PurpleJS? Please checkout the following links:
+This post is just scratching the surface of what PurpleJS can do. What to check out what more PurpleJS can do? Please checkout the following resources:
 
 * Main webpage - http://purplejs.io
+* Examples - https://github.com/purplejs/purplejs-examples
 * GitHub project - https://github.com/purplejs/purplejs
 * GitHub wiki - https://github.com/purplejs/purplejs/wiki
-* Examples - https://github.com/purplejs/purplejs-examples
 
 
