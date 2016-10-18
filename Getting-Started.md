@@ -54,7 +54,7 @@ exports.get = function(req) {
 };
 ```
 
-When we now refresh our browser again ([`http://localhost:8080`](http://localhost:8080)), then a `Hello World` message appears. Simple, but illustrates how simple it is to create a controller. You export the `HTTP method` that should be handled and returns the response. This response has properties like `body`, `contentType`, `headers` and `status`. The `status` is default set to `200` (OK). If we want to return JSON instead, just set a JSON-array or JSON-object to the `body` property.
+When we now refresh our browser again ([`http://localhost:8080`](http://localhost:8080)), then a `Hello World` message appears. Simple, but this illustrates how simple it is to create a controller. You export the `HTTP method` that should be handled and returns the response. This response has properties like `body`, `contentType`, `headers` and `status`. The `status` is default set to `200` (OK). If we want to return JSON instead, just set a JSON-array or JSON-object to the `body` property.
 
 ```js
 exports.get = function(req) {
@@ -135,7 +135,7 @@ exports.get = function(req) {
 
 If we now request [`http://localhost:8080`](http://localhost:8080) we will get a `404` since we no longer have a route on `/`, but on `/random`. Accessing [`http://localhost:8080/random`](http://localhost:8080/random) will now give us a random number between `1` and `10`.
 
-We can also use path-parameters to configure a route. If we want to access a random number between `1` and `100` using the `/random/100` we can add a route like this:
+We can also use path parameters to configure a route. If we want to access a random number between `1` and `100` using the `/random/100` we can add a route like this:
 
 ```js
 router.get('/random/{max}', function(req) {
