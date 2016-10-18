@@ -33,8 +33,6 @@ If everything works, you will see something like this:
  |  __/| |_| | |  | |_) | |  __/ |_| |___) |
  |_|    \__,_|_|  | .__/|_|\___|\___/|____/
                   |_|
-
-15:18:34.394 INFO     i.p.b.i.server.EngineConfigurator - Running in DEV mode. Do not use in production!
 ...
 ```
 
