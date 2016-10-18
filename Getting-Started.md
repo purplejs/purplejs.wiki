@@ -11,7 +11,7 @@ First, we need to setup the project. Create a directory to hold the project file
 
 ```
 plugins {
-  id "io.purplejs.boot" version "0.7.0"
+  id "io.purplejs.boot" version "0.8.0"
 }
 ```
 
@@ -41,7 +41,30 @@ Congratulations, the project is now set up and we can start coding our applicati
 
 ## Main application file
 
-If we open our browser and go to [`http://localhost:8080`](http://localhost:8080) we will see an error saying that `/app/main.js` is not found. This is our main entry-point for the application and is required.
+If we open our browser and go to [`http://localhost:8080`](http://localhost:8080) we will see an error saying that `/app/main.js` is not found. This is our main entry-point for the application and it is required. 
+
+So, let's create the file `src/main/resources/app/main.js` and add the following:
+
+```
+exports.get = function(req) {
+  return {
+    body: 'Hello World!'
+  };
+};
+```
+
+When we now refresh our browser again ([`http://localhost:8080`](http://localhost:8080)), then a `Hello World` message appears. Simple but illustrates how simple it is to create a controller. You export the `HTTP method` that should be handled and returns the response. This response has properties like `body`, `contentType`, `headers` and `status`. The `status` is default set to `200` (OK). If we want to return JSON instead, just set a JSON-array or JSON-object to the `body` property.
+
+```
+exports.get = function(req) {
+  return {
+    body: {
+      name: 'Bill',
+      age: 60
+    }
+  };
+};
+```
 
 
 * What is PurpleJS
