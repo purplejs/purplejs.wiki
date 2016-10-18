@@ -18,7 +18,7 @@ plugins {
 To test if this works, start the server by issuing the following command:
 
 ```
-gradle run
+$ gradle run
 ```
 
 If everything works, you will see something like this:
