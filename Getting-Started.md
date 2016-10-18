@@ -41,6 +41,7 @@ Congratulations, the project is now set up and we can start coding our applicati
 
 ## Main application file
 
+If we open our browser and go to `http://localhost:8080` we will see an error saying that `/app/main.js` is not found. This is our main entry-point for the application and is required.
 
 
 * What is PurpleJS
