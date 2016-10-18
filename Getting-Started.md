@@ -112,14 +112,12 @@ If we now access [`http://localhost:8080`](http://localhost:8080) without any pa
 Sooner or later you will find yourself in need of a router. A router can route requests to different controllers and you can split your logic up into multiple files. Let's change our `main.js` file to include a router.
 
 ```js
-// Create a new router
 var router = require('/lib/router')();
 ```
 
 This router can be configured by adding one or more routes. Every route can match both `HTTP method` and `path`. Let's add a route to get a random number.
 
 ```js
-// Add route to get random number
 router.get('/random', function(req) {
   return {
     body: getRandom(10)
