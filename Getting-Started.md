@@ -1,9 +1,9 @@
 
-[PurpleJS](http://purplejs.io) is a simple and capable framework for creating performant web applications without leaving Javascript. It is created in Java to give the flexibility and performance Java provides. 
+[PurpleJS](http://purplejs.io) is a simple and capable framework for creating performant web applications without leaving Javascript. It is created in Java to harness the flexibility and performance that Java provides. 
 
-In this post I will go through how to get started building your first web-application in PurpleJS. First off, we need to install two things: [Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and [Gradle](https://gradle.org/gradle-download). Java is needed since PurpleJS is built on Java - that does not mean that you will ever need to program in Java, it's only the runtime. Gradle is a build system that is used for building applications in PurpleJS. 
+In this post, I will go through how to get started building your first web-application in PurpleJS. First off, we need to install two things: [Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and [Gradle](https://gradle.org/gradle-download). Java is needed since PurpleJS is built on Java - that does not mean that you will ever need to program in Java, it's only the runtime. Gradle is a build system that is used for building applications in PurpleJS. 
 
-There are multiple ways to create a PurpleJS application, but the fastest way to do it is to use PurpleJS Boot. This is a ready-to-go server that's running Jetty and you do not need to worry about anything except your own application logic.
+There are multiple ways to create a PurpleJS application, but the fastest way to do it is to use PurpleJS Boot. This is a ready-to-go server that's running Jetty so you do not need to worry about anything except your own application logic.
 
 
 ## Setting up the project
@@ -54,7 +54,7 @@ exports.get = function(req) {
 };
 ```
 
-Let's refresh our browser again ([`http://localhost:8080`](http://localhost:8080)), a `Hello World` message should appear. Simple, but this illustrates how simple it is to create a controller. You export the `HTTP method` that should be handled and returns the response. This response has properties like `body`, `contentType`, `headers` and `status`. The `status` is default set to `200` (OK). If we want to return JSON instead, just set a JSON-array or JSON-object to the `body` property.
+Let's refresh our browser again ([`http://localhost:8080`](http://localhost:8080)), and a `Hello World` message should appear. This illustrates how simple it is to create a controller. You export the `HTTP method` that should be handled and return the response. This response has properties like `body`, `contentType`, `headers` and `status`. The `status` is set to `200` (OK) by default. If we want to return JSON instead, just set a JSON-array or JSON-object to the `body` property.
 
 ```js
 exports.get = function(req) {
@@ -72,7 +72,7 @@ The above example will output `{ name: 'Bill', age: 60 }` with `status = 200` an
 
 ## Request parameters
 
-When serving a request we can get various data from the request. If you need to see what's inside the request, you could just return it as JSON like this:
+When serving a request, we can get various data from the request object. If you need to see what's inside the request, you could just return it as JSON like this:
 
 ```js
 exports.get = function(req) {
@@ -83,7 +83,7 @@ exports.get = function(req) {
 ```
 
 Let's modify `main.js` to implement a random generator that returns a random number between `1` and `max`. 
-The `max` parameter should be read from `max` request parameter. First, we define the random number function.
+The `max` parameter should be read from the `max` request parameter. First, we define the random number function.
 
 ```js
 function getRandom(max) {
@@ -91,7 +91,7 @@ function getRandom(max) {
 };
 ```
 
-Then we modify our `exports.get` function to return the random number based on a request parameter.
+Then we modify our `exports.get` function to return the random number based on the `max` request parameter.
 
 ```js
 exports.get = function(req) {
@@ -133,7 +133,7 @@ exports.get = function(req) {
 };
 ```
 
-If we try request [`http://localhost:8080`](http://localhost:8080) now, we will get a `404` since we no longer have a route on `/`, but on `/random`. Accessing [`http://localhost:8080/random`](http://localhost:8080/random) will now give us a random number between `1` and `10`.
+If we request [`http://localhost:8080`](http://localhost:8080) again, we will now get a `404` since we no longer have a route on `/`, but on `/random`. Accessing [`http://localhost:8080/random`](http://localhost:8080/random) will now give us a random number between `1` and `10`.
 
 We can also use path parameters to configure a route. If we want to access a random number between `1` and `100` using the `/random/100` we can add a route like this:
 
@@ -149,7 +149,7 @@ If you now access [`http://localhost:8080/random/100`](http://localhost:8080/ran
 
 ## What's next?
 
-This post is just scratching the surface of what PurpleJS can do. What to check out what more PurpleJS can do? Please checkout the following resources:
+This post is just scratching the surface of what PurpleJS can do. Want to check out what more PurpleJS can do? Please checkout the following resources:
 
 * Main webpage - http://purplejs.io
 * Examples - https://github.com/purplejs/purplejs-examples
