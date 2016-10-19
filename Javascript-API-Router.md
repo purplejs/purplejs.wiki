@@ -1,4 +1,4 @@
-This page describes the `router` javascript API. The API is bundled in
+This page describes the `router` Javascript API. The API is bundled in
 the `purplejs-router` module. Start using it like this:
 
 ```js
@@ -22,7 +22,7 @@ ___
 
 ### get
 
-Adds a route that matches GET method.
+Adds a route that matches the GET method.
 
 **Arguments**
 
@@ -40,7 +40,7 @@ ___
 
 ### post
 
-Adds a route that matches POST method.
+Adds a route that matches the POST method.
 
 **Arguments**
 
@@ -58,7 +58,7 @@ ___
 
 ### delete
 
-Adds a route that matches DELETE method.
+Adds a route that matches the DELETE method.
 
 **Arguments**
 
@@ -76,7 +76,7 @@ ___
 
 ### put
 
-Adds a route that matches PUT method.
+Adds a route that matches the PUT method.
 
 **Arguments**
 
@@ -94,7 +94,7 @@ ___
 
 ### head
 
-Adds a route that matches HEAD method.
+Adds a route that matches the HEAD method.
 
 **Arguments**
 
