@@ -1,4 +1,4 @@
-This page describes the `websocket` javascript API. The API is bundled in
+This page describes the `websocket` Javascript API. The API is bundled in
 the `purplejs-http` module. Start using it like this:
 
 ```js
