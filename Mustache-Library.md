@@ -1,4 +1,4 @@
-This library enables the use of [Mustache](https://mustache.github.io/) as a templating language. It's using [JMustache](https://github.com/samskivert/jmustache) under the hood so it could be variations from the spec. To start using the library, update your build to include the following dependency:
+This library enables the use of [Mustache](https://mustache.github.io/) as a templating language. It's using [JMustache](https://github.com/samskivert/jmustache) under the hood so it can have variations from the spec. To start using the library, update your build to include the following dependency:
 
 ```
 dependencies {
