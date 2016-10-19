@@ -1,4 +1,4 @@
-This library enable the use of [Thymeleaf](http://www.thymeleaf.org/) as a templating language. To start using the library, update your build to include the following dependency:
+This library enables the use of [Thymeleaf](http://www.thymeleaf.org/) as a templating language. To start using the library, update your build to include the following dependency:
 
 ```
 dependencies {
@@ -8,7 +8,7 @@ dependencies {
 
 ### Using
 
-This library only consist of one method called `render`. It takes two parameters: the view and the model. The model is supposed to be a javascript object. Here's an example that renders a list of fruits:
+This library only consists of one method called `render`. It takes two parameters: the view and the model. The model is supposed to be a javascript object. Here's an example that renders a list of fruits:
 
 ```js
 // Require the library.
@@ -28,7 +28,7 @@ var model = {
   }]
 };
 
-// Render the view with supplied model.
+// Render the view with the supplied model.
 var result = thymeleaf.render(view, model);
 ```
 
@@ -47,7 +47,7 @@ Here's the Thymeleaf template:
 
 ### Calling Functions
 
-The model supplied can also include functions. To call the functions passed in the model, you can use `#js.exec(..)` method within the template. Here's a simple template using the function:
+The model supplied can also include functions. To call the functions passed in the model, you can use the `#js.exec(..)` method within the template. Here's a simple template using the function:
 
 ```html
 <div>
