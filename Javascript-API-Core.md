@@ -1,4 +1,4 @@
-This page describes the `core` javascript API. The API is bundled in the `purplejs-core` module. Start using it like this:
+This page describes the `core` Javascript API. The API is bundled in the `purplejs-core` module. Start using it like this:
 
 ```js
 // Import core functions
@@ -18,7 +18,7 @@ ___
 
 ### readText
 
-Reads text from a binary stream. If it's not a binary stream it will return a empty string.
+Reads text from a binary stream. If it's not a binary stream it will return an empty string.
 
 **Arguments**
 
@@ -33,7 +33,7 @@ ___
 
 ### readLines
 
-Reads lines from a stream. If it's not a binary stream it will return a empty array.
+Reads lines from a stream. If it's not a binary stream it will return an empty array.
 
 **Arguments**
 
@@ -70,7 +70,7 @@ Returns the size of a stream.
 
 **Arguments**
 
-* `stream` {stream} - Stream to read get size from.
+* `stream` {stream} - Stream to get size from.
 
 **Example**
 
@@ -96,7 +96,7 @@ ___
 
 ### loadResource
 
-Loads a resource from the specified path. Returns a stream if exists or
+Loads a resource from the specified path. Returns a stream if it exists or
 `undefined` if not.
 
 **Arguments**
