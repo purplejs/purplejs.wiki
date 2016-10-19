@@ -1,4 +1,4 @@
-This page describes the `testing` javascript API. The API is bundled in the `purplejs-testing` module. Start using it like this:
+This page describes the `testing` Javascript API. The API is bundled in the `purplejs-testing` module. Start using it like this:
 
 ```js
 var t = require('/lib/testing');
@@ -36,7 +36,7 @@ ___
 
 ### before
 
-Sets a method that should be executed before every test. This can be used to setup some fixtures that needs to be reset for each test.
+Sets a method that should be executed before every test. This can be used to setup some fixtures that need to be reset for each test.
 
 **Arguments**
 
@@ -92,7 +92,7 @@ Checks if the provided value (`value`) is `true`. Throws an exception if the val
 
 **Arguments**
 
-* `value` {boolean} - Value to be checked for.
+* `value` {boolean} - Value to be checked.
 * `message` {string?} - Optional message.
 
 **Example**
