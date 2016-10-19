@@ -12,8 +12,8 @@ ___
 
 ### require
 
-Loads a new javascript (or json) file and return all exports from that file.
-Follows the some parts of the `require-js` specification.
+Loads a new Javascript (or json) file and returns all exports from that file.
+Follows the same parts of the `require-js` specification.
 
 **Arguments**
 
@@ -54,14 +54,14 @@ ___
 
 ### log
 
-This object has 4 logging functions (`debug`, `info`, `warning`, `error`). Each
+This object has four logging functions (`debug`, `info`, `warning`, `error`). Each
 takes the same number of arguments and will log to the specified logging
 channel.
 
 **Arguments**
 
 * `message` {string} - Message that can be formatted using sprintf syntax.
-* `args` {any...} - An optional list of arguments that is used in the format string.
+* `args` {any...} - An optional list of arguments to be used in the format string.
 
 **Example**
 
@@ -84,7 +84,7 @@ ___
 ### __ (double underscore)
 
 This variable is bound to the `ExecutionContext` and is a Java object.
-You can access all internal components trough this variable and is used
+You can access all internal components through this variable. It is used
 when integrating existing Java libraries into Javascript.
 
 See [JavaDoc](http://purplejs.io/purplejs/javadoc/latest/) for
@@ -93,6 +93,6 @@ See [JavaDoc](http://purplejs.io/purplejs/javadoc/latest/) for
 **Example**
 
 ```js
-// Get hold of the engine settings
+// Get ahold of the engine settings
 var settings = __.engine.settings;
 ```
