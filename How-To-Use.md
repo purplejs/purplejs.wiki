@@ -18,21 +18,21 @@ Before we get started, you will need to install some required software (if you h
 
 You will also need to have a good code editor. Here's a list of my favorite editors that you could try out:
 
-* [IntelliJ](https://www.jetbrains.com/idea/) (free and payed editions)
+* [IntelliJ](https://www.jetbrains.com/idea/) (free and paid editions)
 * [Atom](https://atom.io/) (free)
 * [Visual Studio Code](https://code.visualstudio.com/) (free). 
 
 
 ## Initializing the Project
 
-First thing to do is to initialize your project. Since we are (for now) using Gradle, you will need to create a `build.gradle` file. First, create an empty directory:
+The first thing to do is initialize your project. Since we are (for now) using Gradle, you will need to create a `build.gradle` file. First, create an empty directory:
 
 ```
 mkdir myapp
 cd myapp
 ```
 
-Then, create `build.gradle` file and put in the following code:
+Then create the `build.gradle` file and put in the following code:
 
 ```
 plugins {
@@ -46,7 +46,7 @@ After this you can now test your build. Test it by issuing the following shell c
 gradle build
 ```
 
-Execute your application by running `run` command on Gradle. This will start the server and serve requests on `http://localhost:8080`.
+Execute your application with the `run` command on Gradle. This will start the server and serve requests on `http://localhost:8080`.
 
 ```
 gradle run
@@ -57,7 +57,7 @@ Point your browser to `http://localhost:8080` and notice the error. This is beca
 
 ## Implementing Main
 
-Next thing to do is to create your `main.js` file. This should be placed under `src/main/resources/app` folder. For simplicity, let's just create a simple Hello-application.
+The next thing to do is to create your `main.js` file. This should be placed under the `src/main/resources/app` folder. For simplicity, let's just create a simple Hello-application.
 
 ```js
 exports.get = function () {
