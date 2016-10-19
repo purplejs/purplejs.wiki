@@ -11,7 +11,7 @@ PurpleJS gives Javascript developers access to the vast Java community and the r
 * build fast and lightweight multithreaded applications with Javascript  
 * create server applications with Javascript but access and use Java libraries
 * deliver isomorphic applications - running the same code on both client (i.e. browser) and server
-* build Javascript server applications that runs on any infrastructure
+* build Javascript server applications that run on any infrastructure
 * code fast, no need to compile or re-deploy - especially useful for front-end projects.
 * extend existing Java applications with Javascript
 * participate in the Javascript movement while leveraging your existing investments in Java
