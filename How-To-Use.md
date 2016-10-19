@@ -25,7 +25,7 @@ You will also need to have a good code editor. Here's a list of my favorite edit
 
 ## Initializing the Project
 
-The first thing to do is initialize your project. Since we are (for now) using Gradle, you will need to create a `build.gradle` file. First, create an empty directory:
+The first thing to do is initialize your project. Since we are using Gradle (for now), you will need to create a `build.gradle` file. First, create an empty directory:
 
 ```
 mkdir myapp
@@ -73,4 +73,3 @@ After the file has been saved, head over to `http://localhost:8080` again and be
 ## What's Next
 
 This shows a very limited example but you can head over to the [PurpleJS Examples Repository](https://github.com/purplejs/purplejs-examples) to see more examples. 
-
