@@ -1,4 +1,4 @@
-This library enable the use of [Mustache](https://mustache.github.io/) as a templating language. It's using [JMustache](https://github.com/samskivert/jmustache) under the hood so it could be variations from the spec. To start using the library, update your build to include the following dependency:
+This library enables the use of [Mustache](https://mustache.github.io/) as a templating language. It's using [JMustache](https://github.com/samskivert/jmustache) under the hood so it could be variations from the spec. To start using the library, update your build to include the following dependency:
 
 ```
 dependencies {
@@ -8,7 +8,7 @@ dependencies {
 
 ### Using
 
-This library only consist of one method called `render`. It takes two parameters: the view and the model. The model is supposed to be a javascript object. Here's an example that renders a list of fruits:
+This library only consists of one method called `render`. It takes two parameters: the view and the model. The model is supposed to be a Javascript object. Here's an example that renders a list of fruits:
 
 ```js
 // Require the library.
