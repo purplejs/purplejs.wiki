@@ -104,7 +104,7 @@ ___
 
 ### assertEquals
 
-Checks if `actual` value is equals to `expected` value (`actual == expected`). Throws exception otherwise.
+Checks if `actual` value equals `expected` value (`actual == expected`). Throws exception otherwise.
 
 **Arguments**
 
