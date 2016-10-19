@@ -1,4 +1,4 @@
-This page describes the `http` javascript API. The API is bundled in the
+This page describes the `http` Javascript API. The API is bundled in the
 `purplejs-http` module. Start using it like this:
 
 ```js
@@ -32,7 +32,7 @@ ___
 
 ### isJsonBody
 
-Returns true if the request-body is json-type. False if the request is
+Returns true if the request-body is json-type. Returns false if the request is
 not a body or if it's not of json-type.
 
 **Example**
