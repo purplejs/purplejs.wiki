@@ -1,9 +1,9 @@
 
 [PurpleJS](http://purplejs.io) is a simple and capable framework for creating performant web applications without leaving Javascript. It is created in Java to give the flexibility and performance Java provides. 
 
-In this post I will go trough how to get started building your first web-application in PurpleJS. First off, we need to install two things: [Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and [Gradle](https://gradle.org/gradle-download). Java is needed since PurpleJS is built on Java - that does not mean that you will ever need to program in Java, it's only the runtime. Gradle is a build system that is used for building applications in PurpleJS. 
+In this post I will go through how to get started building your first web-application in PurpleJS. First off, we need to install two things: [Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and [Gradle](https://gradle.org/gradle-download). Java is needed since PurpleJS is built on Java - that does not mean that you will ever need to program in Java, it's only the runtime. Gradle is a build system that is used for building applications in PurpleJS. 
 
-It's multiple ways to create a PurpleJS application, but the fastest way to do it is to use PurpleJS Boot. This is a ready-to-go server that's running Jetty and you do not need to worry about anything except your own application logic.
+There are multiple ways to create a PurpleJS application, but the fastest way to do it is to use PurpleJS Boot. This is a ready-to-go server that's running Jetty and you do not need to worry about anything except your own application logic.
 
 
 ## Setting up the project
@@ -37,7 +37,7 @@ If everything works, you will see something like this:
 ...
 ```
 
-Congratulations, the project is now set up and we can start coding our application. Let's leave the application running. The system will pick up any changes so we do not need to restart the server while coding.
+Congratulations, the project is now set up and we can start coding our application. Let's leave the application running. The system will pick up any changes so there is no need to restart the server while coding.
 
 
 ## Main application file
@@ -54,7 +54,7 @@ exports.get = function(req) {
 };
 ```
 
-When we now refresh our browser again ([`http://localhost:8080`](http://localhost:8080)), then a `Hello World` message appears. Simple, but this illustrates how simple it is to create a controller. You export the `HTTP method` that should be handled and returns the response. This response has properties like `body`, `contentType`, `headers` and `status`. The `status` is default set to `200` (OK). If we want to return JSON instead, just set a JSON-array or JSON-object to the `body` property.
+Let's refresh our browser again ([`http://localhost:8080`](http://localhost:8080)), a `Hello World` message should appear. Simple, but this illustrates how simple it is to create a controller. You export the `HTTP method` that should be handled and returns the response. This response has properties like `body`, `contentType`, `headers` and `status`. The `status` is default set to `200` (OK). If we want to return JSON instead, just set a JSON-array or JSON-object to the `body` property.
 
 ```js
 exports.get = function(req) {
@@ -72,7 +72,7 @@ The above example will output `{ name: 'Bill', age: 60 }` with `status = 200` an
 
 ## Request parameters
 
-When serving a request we can get various information from the request. If you need to see what's inside the request, you could just return it as JSON like this:
+When serving a request we can get various data from the request. If you need to see what's inside the request, you could just return it as JSON like this:
 
 ```js
 exports.get = function(req) {
@@ -103,7 +103,7 @@ exports.get = function(req) {
 };
 ```
 
-If we now access [`http://localhost:8080`](http://localhost:8080) without any parameters, we will get a random number between `1` and `10`. Requesting [`http://localhost:8080?max=100`](http://localhost:8080?max=100) will give a random number between `1` and `100`. 
+If we access [`http://localhost:8080`](http://localhost:8080) now without any parameters, we will get a random number between `1` and `10`. Requesting [`http://localhost:8080?max=100`](http://localhost:8080?max=100) will return a random number between `1` and `100`. 
 
 
 
@@ -133,7 +133,7 @@ exports.get = function(req) {
 };
 ```
 
-If we now request [`http://localhost:8080`](http://localhost:8080) we will get a `404` since we no longer have a route on `/`, but on `/random`. Accessing [`http://localhost:8080/random`](http://localhost:8080/random) will now give us a random number between `1` and `10`.
+If we try request [`http://localhost:8080`](http://localhost:8080) now, we will get a `404` since we no longer have a route on `/`, but on `/random`. Accessing [`http://localhost:8080/random`](http://localhost:8080/random) will now give us a random number between `1` and `10`.
 
 We can also use path parameters to configure a route. If we want to access a random number between `1` and `100` using the `/random/100` we can add a route like this:
 
