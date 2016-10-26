@@ -116,7 +116,7 @@ Sooner or later you will find yourself in need of a router. A router can route r
 var router = require('/lib/router')();
 ```
 
-This router can be configured by adding one or more routes. Every route can match both `HTTP method` and `path`. Let's add a route to get a random number.
+This router can be configured by adding one or more routes. Every route can match both HTTP `method` and `path`. Let's add a route to get a random number.
 
 ```js
 router.get('/random', function(req) {
@@ -126,7 +126,7 @@ router.get('/random', function(req) {
 });
 ```
 
-To make this work we will need to modify our `exports.get` method so it delegates to the router that we have just configured.
+To make this work we will need to modify our exports.get method so it delegates to the router that we have just configured.
 
 ```js
 exports.get = function(req) {
@@ -134,9 +134,9 @@ exports.get = function(req) {
 };
 ```
 
-If we request [`http://localhost:8080`](http://localhost:8080) again, we will now get a `404` since we no longer have a route on `/`, but on `/random`. Accessing [`http://localhost:8080/random`](http://localhost:8080/random) will now give us a random number between `1` and `10`.
+If we now request [`http://localhost:8080`](http://localhost:8080) we will get a `404` since we no longer have a route on `/`, but on `/random`. Accessing [`http://localhost:8080/random`](http://localhost:8080/random) will now give us a random number between 1 and 10.
 
-We can also use path parameters to configure a route. If we want to access a random number between `1` and `100` using the `/random/100` we can add a route like this:
+We can also use path parameters to configure a route. If we want to access a random number between 1 and 100 using the `/random/100` we can add a route like this:
 
 ```js
 router.get('/random/{max}', function(req) {
@@ -146,7 +146,7 @@ router.get('/random/{max}', function(req) {
 });
 ```
 
-If you now access [`http://localhost:8080/random/100`](http://localhost:8080/random/100) it will give you a random number between `1` and `100`. 
+If you now access [`http://localhost:8080/random/100`](http://localhost:8080/random/100) it will give you a random number between 1 and 100.
 
 ## What's next?
 
