@@ -2,6 +2,7 @@
 
 * [Home](Home)
 * [How To Use](How-To-Use)
+* [Getting Started](Getting-Started)
 
 **Integration**
 
