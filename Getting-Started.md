@@ -55,7 +55,9 @@ exports.get = function(req) {
 };
 ```
 
-Let's refresh our browser again ([`http://localhost:8080`](http://localhost:8080)), and a `Hello World` message should appear. This illustrates how simple it is to create a controller. You export the `HTTP method` that should be handled and return the response. This response has properties like `body`, `contentType`, `headers` and `status`. The `status` is set to `200` (OK) by default. If we want to return JSON instead, just set a JSON-array or JSON-object to the `body` property.
+When we now refresh our browser again (http://localhost:8080), then a Hello World message appears. Simple, but this illustrates how simple it is to create a controller. You export the HTTP method that should be handled and returns the response. This response has properties like body,  contentType,  headers and status. The status is default set to 200 (OK). If we want to return JSON instead, just set a JSON-array or JSON-object to the body property.
+
+When we now refresh our browser again ([`http://localhost:8080`](http://localhost:8080)), then a `Hello World` message appears. Simple, but this illustrates how simple it is to create a controller. You export the `HTTP method` that should be handled and return the response. This response has properties like `body`, `contentType`, `headers` and `status`. The `status` is default set to `200` (OK). If we want to return JSON instead, just set a JSON-array or JSON-object to the `body` property.
 
 ```js
 exports.get = function(req) {
@@ -73,7 +75,7 @@ The above example will output `{ name: 'Bill', age: 60 }` with `status = 200` an
 
 ## Request parameters
 
-When serving a request, we can get various data from the request object. If you need to see what's inside the request, you could just return it as JSON like this:
+Request can contain various information. If you need to see what’s inside the request, just return the entire object as JSON like this:
 
 ```js
 exports.get = function(req) {
@@ -83,8 +85,7 @@ exports.get = function(req) {
 };
 ```
 
-Let's modify `main.js` to implement a random generator that returns a random number between `1` and `max`. 
-The `max` parameter should be read from the `max` request parameter. First, we define the random number function.
+Let's modify `main.js` to implement a random generator that returns a random number between `1` and `max`. The `max` parameter should be read from `max` request parameter. First, we define the random number function.
 
 ```js
 function getRandom(max) {
@@ -92,7 +93,7 @@ function getRandom(max) {
 };
 ```
 
-Then we modify our `exports.get` function to return the random number based on the `max` request parameter.
+Then we modify our `exports.get` function to return the random number based on a request parameter.
 
 ```js
 exports.get = function(req) {
@@ -104,8 +105,7 @@ exports.get = function(req) {
 };
 ```
 
-If we access [`http://localhost:8080`](http://localhost:8080) now without any parameters, we will get a random number between `1` and `10`. Requesting [`http://localhost:8080?max=100`](http://localhost:8080?max=100) will return a random number between `1` and `100`. 
-
+If we now access [`http://localhost:8080`](http://localhost:8080) without any parameters, we will get a random number between 1 and 10. Requesting [`http://localhost:8080?max=100`](http://localhost:8080?max=100) will give a random number between 1 and 100.
 
 
 ## Routing
