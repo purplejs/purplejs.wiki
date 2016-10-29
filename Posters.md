@@ -1,1 +1,1 @@
-Here's some amazing posters created by our own designer (@tlo).
+Here's some amazing posters created by our own designer (https://github.com/torlokken).
