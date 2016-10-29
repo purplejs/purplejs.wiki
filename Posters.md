@@ -11,7 +11,7 @@ Here's some amazing posters created by our own designer (https://github.com/torl
 To add new posters do the following:
 
 * Clone wiki repository (git@github.com:purplejs/purplejs.wiki.git)
-* Add posters to `posters` directory. One `thumb-xxx.jpg` (150 px wide) and a larger poster (800 px wide).
+* Add posters to `posters` directory. One `thumb-xxx.jpg` (150 px wide) and a larger poster named `xxx.jpg` (800 px wide).
 * Checkin the changes and push.
 * Edit this page with the thumb and link to larger image.
 
