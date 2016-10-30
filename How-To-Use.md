@@ -36,7 +36,7 @@ Then create the `build.gradle` file and put in the following code:
 
 ```
 plugins {
-  id "io.purplejs.boot" version "0.6.0"
+  id "io.purplejs.boot" version "0.8.0"
 }
 ```
 
