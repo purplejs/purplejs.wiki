@@ -5,6 +5,7 @@ Here's some amazing posters created by our own designer (https://github.com/torl
 [![Jurassic World Movie](https://github.com/purplejs/purplejs/wiki/posters/thumb-jw.jpg)](https://github.com/purplejs/purplejs/wiki/posters/jw.jpg)
 [![Ruler](https://github.com/purplejs/purplejs/wiki/posters/thumb-ruler.jpg)](https://github.com/purplejs/purplejs/wiki/posters/ruler.jpg)
 [![Halloween](https://github.com/purplejs/purplejs/wiki/posters/thumb-halloween.jpg)](https://github.com/purplejs/purplejs/wiki/posters/halloween.jpg)
+[![Matrix Movie](https://github.com/purplejs/purplejs/wiki/posters/thumb-matrix.jpg)](https://github.com/purplejs/purplejs/wiki/posters/matrix.jpg)
 
 ### Adding new posters
 
